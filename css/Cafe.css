@@ -1,0 +1,322 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: "Oswald", sans-serif;
+}
+p{
+    font-family: "Raleway", sans-serif;
+}
+.title1{
+    padding-right: 30%;
+    color: #96746b;
+    font-size: 40px;
+    font-weight: bold;
+    padding-left: 5%;
+}
+.header a{
+    padding-right: 1%;
+    font-size: 100%;
+    text-decoration: none;
+    color: #19100F;
+}
+#Banner{
+    background-image: url(../images/banner-bg.jpg);
+    background-size: cover;
+    background-position: center center;
+    padding: 30%;
+    padding-top: 300px;
+    padding-bottom: 300px;
+    padding-left: 5%;
+}
+.bannert{
+    font-weight: bold;
+    font-size: 500%;
+}
+.text1{
+    color: #c7a17a;
+}
+.text2{
+    color: #96746b; 
+}
+#Banner p{
+    color: #fff;
+    font-size: 120%;
+    margin-top: 0%;
+    margin-bottom: 3%;
+}
+.button{
+    font-size: 20px;
+    padding: 15px 20px 15px;
+    text-decoration: none;
+    background-color: #19100F;
+    color: #fff;
+}
+.ads{
+    margin: 5% 5%;
+    height: 500px;
+}
+.adimg{
+    width: 48%;
+    background-size: cover;
+    background-position: center;
+    float: left;
+}
+.ad1{
+    background-image: url(../images/ads-img1.jpg);  
+    margin-right: 4%;
+}
+.ad2{
+    background-image: url(../images/ads-img2.jpg);
+}
+.adtext{
+    padding: 20% 10%;
+    color: #fff;
+    text-shadow: 2px 2px 5px black;
+}
+.read{
+    color: #fff;
+    font-weight: bold;
+}
+.title2{
+    margin-top: 5%;
+    text-align: center;
+}
+.title2 p{
+    color: #c7a17a;
+    margin-bottom: 5px;
+    font-size: 130%;
+    font-style: italic;
+    font-weight: 500;
+}
+.title2 h1{
+    margin-top: 5px;
+    text-decoration: underline #c7a17a;
+}
+.merchbox{
+    margin: 3% 5%;
+    height: 550px;
+
+}
+.prodimg{
+    padding: 58% 0;
+    background-size: cover;
+    background-position: center;
+}
+.prod{
+    float: left;
+    width: 23%;
+    margin: 0 1% 20px;
+}
+.prod1{
+    background-image: url(../images/merch-img1.jpg); 
+}
+.prod2{
+    background-image: url(../images/merch-img2.jpg); 
+}
+.prod3{
+    background-image: url(../images/merch-img3.jpg); 
+}
+.prod4{
+    background-image: url(../images/merch-img4.jpg); 
+}
+.prod5{
+    background-image: url(../images/merch-img5.jpg); 
+}
+.prod6{
+    background-image: url(../images/merch-img6.jpg); 
+}
+.prod7{
+    background-image: url(../images/merch-img7.jpg); 
+}
+.prod8{
+    background-image: url(../images/merch-img8.jpg); 
+}
+.prod p{
+    color: #19100F;
+    margin: 0%;
+}.prod h1{
+    margin: 0%;
+}
+.prod h3{
+    margin: 0%;
+}
+#discount{
+    background-image: url(../images/discount-img.jpg);
+    margin-top: 70%;
+    background-position: center;
+    background-size: cover;
+    text-align: center;
+    padding: 10%;
+    margin: 0% 5%;
+    color: #fff;
+    text-shadow: 2px 2px 3px black;
+}
+.disctext p{
+    font-style: italic;
+}
+#discount a{
+    font-size: 110%;
+    padding: 15px 20px 15px;
+    text-decoration: none;
+    background-color: #ffffff80;
+    color: black;
+    text-shadow: 0px 0px 0px;
+    font-family: "Raleway", sans-serif;
+    font-weight: bold;
+}
+.prod9{
+    background-image: url(../images/merch-img9.jpg); 
+}
+.prod10{
+    background-image: url(../images/merch-img10.jpg); 
+}
+.prod11{
+    background-image: url(../images/merch-img11.jpg); 
+}
+.prod12{
+    background-image: url(../images/merch-img12.jpg); 
+}
+.ad3{
+    background-image: url(../images/ads-img3.jpg);  
+    margin-right: 4%;
+}
+.ad4{
+    background-image: url(../images/ads-img4.jpg);
+}
+.ad5{
+    background-image: url(../images/ads-img5.jpg);  
+    margin-right: 4%;
+}
+.ad6{
+    background-image: url(../images/ads-img6.jpg);
+}
+.ads h1{
+    font-size: 300%;
+}
+.ads a{
+    font-size: 150%;
+}
+#reserve{
+    clear: both;
+    margin: 3% 5%;
+}
+form{
+    overflow: hidden;
+}
+.column{
+    float: left;
+    width: 49%;
+    height: 750px;
+    padding: 3%;
+    background-color: #f2f2f2;
+    box-sizing: border-box;
+}
+.right{
+    margin-left: 1%;
+}
+.column label{
+    font-weight: bold;
+}
+input[type="text"] ,input[type="email"] ,input[type="number"] ,input[type="date"], select, textarea{
+    display: block;
+    width: 100%;
+    padding: 1.5%;
+    margin: 1% 0 2%;
+    border: none;
+    box-sizing: border-box;
+}
+h4, .time, .cards{
+    text-align: center;
+}
+h4{
+    font-size: larger;
+}
+.cards img{
+    width: 20%;
+}
+.column button{
+    width: 100%;
+    padding: 1.5%;
+    margin-top: 2%;
+    border: none;
+    background-color: #c7a17a;
+    font-weight: bold;
+    font-size: 110%;
+}
+.footing{
+    background-image: url(../images/footer-img.jpg);
+    padding: 3% 5%;
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+}
+.foottext{
+    color: #fff;
+    float: left;
+    width: 22%;
+    margin-right: 3%;
+}
+.foottext h3, .foottext p{
+    margin: 0;
+}
+
+.foottext th, td{
+    font-family: "Raleway", sans-serif;
+
+}
+.foottext p{
+    color: #c7a17a;
+}
+.end{
+    background-color: #19100F;
+    height: 100px;
+    color: #fff;
+}
+.end div{
+    color: #fff;
+    float: left;
+    width: 14%;
+    padding-left: 16%;
+    margin-top: .5%;
+}
+.end p{
+    margin-top: 15%;
+}
+.socs{
+ padding-top: 1.5%;
+}
+.socs a{
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    background-position: center;
+    background-size: cover;
+}
+.fb{
+    background-image: url(../images/icon-fb.png);
+}
+.ig{
+    background-image: url(../images/icon-ig.png);
+}
+.tw{
+    background-image: url(../images/icon-tw.png);
+}
+.search{
+    overflow: hidden;
+}
+.search button{
+    float: left;
+    padding: 3%;
+    margin-top: .91%;
+    border: none;
+    background-color: #c7a17a;
+    font-weight: bold;
+    font-size: 80%;
+}
+.search input{
+    float: left;
+    width: 60%;
+    padding: 3%;
+    margin: 1% 2% 2%;
+    border: none;
+}
